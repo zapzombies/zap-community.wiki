@@ -48,4 +48,14 @@ Once you have created the door bounds, you may add *sides* to the door. A door s
 
 There should be only 1 door side per room that may be opened when the player activates the door. Typically, this means that doors will have 2 sides (but doors with more than 2 sides are fully supported). 
 
+### Defining spawnpoints
+
+Spawnpoints are locations where mobs may spawn. There are two types of spawnpoints: window spawnpoints, and room spawnpoints. To create either, run `/mapeditor spawn create [spawnrule-name]` where `[spawnrule-name]` is the name of an already existing *spawnrule* (see the "Defining spawnrules" section for info). Spawnpoints will be created in the most recently selected block. Spawnpoints created in window bounds will be "window" spawnpoints, which apply a special AI that makes mobs attempt to escape the window. Spawnpoints created in a room will be room spawnpoints, which do not apply any "escape" AI. 
+
+### Defining spawnrules 
+
+Spawnrules determine what mobs can be spawned at spawnpoint. One spawnrule can be used by any number of spawnpoints. Spawnrules contain a set of mob types, and may act as either a "whitelist" or "blacklist".
+
+To create a spawnrule, run `/mapeditor spawnrule create [spawnrule-name] [is-blacklist] [mob-names]`. `[spawnrule-name]` is the name of the spawnrule, which spawnpoints will reference. If `[is-blacklist]` is `true`, the spawnrule will use blacklist behavior; otherwise if `false` it will use whitelist behavior. `[mob-names]` should be a comma-separated list formatted like `mob_name,mob_name2,mob_name3` which defines the mobs in the spawnrule (filter).
+
 ## **WIP: More documentation will be added eventually**
