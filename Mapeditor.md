@@ -34,5 +34,13 @@ To create "face bounds", and thus a window, run `/mapeditor window create` after
 
 If you did this successfully, the face bounds should all be outlined in blue particles.
 
-To create interior bounds, you will need to refer to windows by the numbers you assigned them earlier. To do this, select part of the interior, and run `/mapeditor window addbounds [window-index]`, where `[window-index]` is the number you marked. This command can be run multiple times for the same window; it will create multiple bounds. As in most cases, try to avoid creating too many interior bounds, as that may degrade performance. 
+To create interior bounds, you will need to refer to windows by the numbers you assigned them earlier. To do this, select part of the interior, and run `/mapeditor window addbounds [window-index]`, where `[window-index]` is the number you marked. This command can be run multiple times for the same window; it will create multiple bounds. As in most cases, try to avoid creating too many interior bounds, as it may degrade performance. 
+
+### Defining doors
+
+To create doors for a map, first mark all doors in the map with a number, starting at 0, as you would with windows. Then, starting at door 0, select all or part of it and run `/mapeditor door addbounds [door-index]`, where `[door-index]` is the number you marked. Doors must be contained in a room. 
+
+Once that is done, you may add *sides* to the door. A door side defines a room which the door may open to, as well as the region in which the player must stand in order to open it. To create a door side, first select a relatively large region in which the player will be *required* to stand in order to open the door successfully. As a rule of thumb, make sure the bounds is big enough so that the player cannot stand outside of it while still being able to reach one of the blocks that make up the door. Then, run `/mapeditor door side [door-index] [opens-to]`, where `[door-index]` is the number assigned to the door and `[opens-to]` is the name of the room that will be accessed when the player opens the door while standing in the side bounds you just selected.
+
+There should be only 1 door side per room that may be opened when the player activates the door. Typically, this means that doors will have 2 sides (but doors with more than 2 sides are fully supported). 
 
