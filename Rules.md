@@ -20,7 +20,7 @@ Players banned in-game should always be banned from Discord, for the duration of
 
 ## Cheating
 
-We have a near zero-tolerance policy for cheating of any kind. "Cheating" is, simply, defined as the usage of modifications designed to provide an unfair advantage ("hacked clients") or tools (software/hardware) used to automate non-trivial in-game actions (autoclickers/macros). 
+We have a near zero-tolerance policy for cheating of any kind. "Cheating" is, simply, defined as the usage of modifications designed to provide an unfair advantage ("hacked clients") or tools (software/hardware) used to automate non-trivial in-game actions ("autoclickers" are banned; but chat macros are not). 
 
 Using autoclickers or macros is considered a relatively mild form of cheating, and is punished by a comparatively short ban of 30 days for the first offense, 90 for the second, a year-long ban for the third, and a permanent ban for the fourth. Using more "severe" cheats, such as many features provided by hacked clients (fly, noclip, etc) will result in a _permanent_ ban on the first incident.
 
