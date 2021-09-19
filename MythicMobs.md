@@ -2,7 +2,7 @@ This page will document all custom MythicMobs features that we add. General docu
 
 Time units, unless specified otherwise, are measured in ticks. One tick is equal to 1/20 of a second in real time, if the server is running at optimal speed (TPS). Distances, unless specified otherwise, are measured in squared blocks. To convert squared to non-squared units, take the square root of the value. 
 
-# MythicMobs Custom AI Goals
+# Custom AI Goals
 
 ## Goal categories
 
@@ -67,3 +67,56 @@ This goal is functionally the same as is used by vanilla pre-1.9 skeletons and w
 ### **`zombiesStrafeBowShoot`** (inherits `Ranged`)
 
 This goal is equivalent to 1.9+ skeleton AI (incorporates strafing and bow drawback animation). It need not be only applied to skeletons, at least in theory; but it still must only be applied to entities which are capable of making ranged attacks. Like `zombiesProjectileShoot`, it currently has no parameters of its own, but some may be added in the future.
+
+# Custom Mechanics
+
+All custom MythicMobs mechanics are implemented as skills.
+
+## Goal categories
+
+Goal categories define shared conditions for the successful execution of skills. Currently, categories do not define shared parameters, although this may change in the future.
+
+### **`Zombies Arena Skill`**
+
+All arena skills will only execute successfully if the game has started.
+
+***
+
+### **`Zombies Player Skill`** (inherits `Zombies Arena Skill`)
+
+All player skills will only execute successfully if the caster has a valid Zombies player as an AI target, in addition to any conditions imposed by `Zombies Arena Skill`. All MythicMobs targeting functionality is ignored, unless the skill explicitly declares it may target other players or entities. 
+
+***
+
+## Concrete mechanics
+
+These are all named mechanics you may apply to mobs, as skills.
+
+### **`zombiesArrowBarrage`**
+
+Shoots a predefined number of arrows at the target. If the mob is already in the process of shooting a barrage when this skill is triggered, the more recent skill execution will not execute.
+
+* **arrowCount** (integer): The number of arrows in total that will be shot when the skill executes. **Default**: 10
+
+* **velocity** (double): The speed at which the arrows are fired. **Default**: 1.0
+
+* **onFireDuration** (int): The number of ticks for which the arrow will be on fire. **Default**: 0
+
+* **fireInterval** (int): The number of ticks between each arrow is fired. The minimum interval is 0 (an arrow every tick). **Default**: 5
+
+* **arrowLifetime** (int): The number of ticks it takes for the fired arrows to despawn. **Default**: 100
+
+***
+
+### **`zombiesCobweb`**
+
+Spawns a cobweb at the target's location. Line of sight is required.
+
+* **cobwebLifetime** (int): The number of ticks the cobweb will exist. **Default**: 40
+
+* **rangeSquared** (double): The maximum distance away from the target the caster must be in order to execute the skill. **Default**: 225
+
+***
+
+### **WIP**, more documentation will be added eventually
+
