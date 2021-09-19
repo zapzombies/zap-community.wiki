@@ -118,5 +118,19 @@ Spawns a cobweb at the target's location. Line of sight is required.
 
 ***
 
+### **`shootSkullMechanic`**
+
+Shoots a Wither skull at the current target.
+
+* **speed** (double): The speed (multiplies the unit velocity vector). **Default**: 1.0
+
+* **effectDuration** (int): The duration of the wither effect, in ticks. **Default**: 60
+
+* **effectAmplifier** (int): The amplifier of the wither effect. **Default**: 1
+
+* **isCharged** (boolean): If the skull is charged or not. **Default**: false
+
+***
+
 ### **WIP**, more documentation will be added eventually
 
