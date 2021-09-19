@@ -44,3 +44,4 @@ Once you have created the door bounds, you may add *sides* to the door. A door s
 
 There should be only 1 door side per room that may be opened when the player activates the door. Typically, this means that doors will have 2 sides (but doors with more than 2 sides are fully supported). 
 
+## **WIP: More documentation will be added eventually**
