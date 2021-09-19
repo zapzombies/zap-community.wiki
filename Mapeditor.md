@@ -16,6 +16,10 @@ Then, run `/mapeditor map create [map-name]`, replacing `[map-name]` with the na
 
 Once this is done, you should see a red particle outline surrounding the selected region.
 
+### Editing an existing map
+
+Editing an existing map is simple: load the SWM world in which the map was created using `/swm load [world-name]`, teleport to it using `/swm goto [world-name]` and finally run `/mapeditor map edit [map-name]`. Then, you may make additions as desired (although as of right now you cannot delete existing elements without manually editing the mapdata .json file). 
+
 ### Defining rooms
 
 Rooms are defined by a multiple bounds, which are selected in the same way as map bounds: by choosing two corners which define the bounds. 
