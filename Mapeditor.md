@@ -58,4 +58,26 @@ Spawnrules determine what mobs can be spawned at spawnpoint. One spawnrule can b
 
 To create a spawnrule, run `/mapeditor spawnrule create [spawnrule-name] [is-blacklist] [mob-names]`. `[spawnrule-name]` is the name of the spawnrule, which spawnpoints will reference. If `[is-blacklist]` is `true`, the spawnrule will use blacklist behavior; otherwise if `false` it will use whitelist behavior. `[mob-names]` should be a comma-separated list formatted like `mob_name,mob_name2,mob_name3` which defines the mobs in the spawnrule (filter).
 
+### Defining shops
+
+Shops can be created with the command `/mapeditor shop create [shop-type]`. If the shop is meant to be a perk shop, first select the block that you have to interact with in order to use the shop. For perks, this is typically a button, but it can technically be any block besides ones that don't have collision (like water, air, lava, ...)
+
+For shops in which you don't interact with a block (armor, guns, ...), place a block where you want the armorstand/item to spawn, select it, and then run the command. The location where you are standing is used as the position for the shop's hologram. This will need manual adjustment either way, so don't bother getting it exact.
+
+`[shop-type]` (currently) can be any of these values:
+
+* ARMOR_SHOP,
+* DOOR,
+* GUN_SHOP,
+* PERK_MACHINE,
+* ULTIMATE_MACHINE,
+* TEAM_MACHINE,
+* POWER_SWITCH,
+* LUCKY_CHEST,
+* PIGLIN_SHOP
+
+Disclaimer: I don't know if `PIGLIN_SHOP` actually works or not. Use at your own risk.
+
+Additional data about the shop, such as the cost it takes to purchase items, the items themselves, and other things must be input manually and can't be done via the mapeditor. 
+
 ## **WIP: More documentation will be added eventually**
