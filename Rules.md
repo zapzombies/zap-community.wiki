@@ -32,7 +32,7 @@ This list includes a general outline of our rules. **Note that they are very ope
 
 **Rule 5: `Do not harass fellow community members.`**
 
-*This includes doxxing, threatening to do so, repeated ill-intentioned mockery, and similar behaviors. Harassment is not tolerate whatsoever, and staff are encouraged to mute or ban for this as they see fit.*
+*This includes doxxing, threatening to do so, repeated ill-intentioned mockery, and similar behaviors. Harassment is not tolerated whatsoever, and staff are encouraged to mute or ban for this as they see fit.*
 
 **Rule 6: `Don't be edgy for the sake of it.`**
 
@@ -96,6 +96,6 @@ You are not allowed to use mods that perform non-trivial actions: player movemen
 
 ## Glitches/exploits
 
-Glitches and exploits, as long as they are performed using the vanilla client under normal conditions (and subject to limitations as talked about under the "Cheating" section), are fully allowed. Leaderboard times may be freely set even if the run used glitches. *However*, after a significant glitch is patched by the development team, *all leaderboards that could have possibly been effected by the glitch will be reset*. 
+Glitches and exploits, as long as they are performed using the vanilla client under normal conditions (and subject to limitations as talked about under the "Cheating" section), are fully allowed. Leaderboard times may be freely set even if the run used glitches. *However*, after a significant glitch is patched by the development team, *all leaderboards that could have possibly been affected by the glitch will be reset*. 
 
 In the future, there may be substantial rewards given to players who report bugs which may be used to achieve faster times. Additionally, we may implement a run verification system where it will be necessary to submit full-run recordings from each player's perspective. 
