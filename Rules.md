@@ -40,7 +40,7 @@ This list includes a general outline of our rules. **Note that they are very ope
 
 **Rule 7: `Try to avoid discussing topics like religion or politics.`**
 
-*Guideline rule, but it's worth mentioning here. I don't have a problem with mature discussion of these topics, but as I am expecting all such discussion to devolve into less mature territory, I highly recommend not even broaching these subjects.*
+*Guideline rule, but it's worth mentioning here. We don't have a problem with mature discussion of these topics, if you can manage that.*
 
 **Rule 8: `Talk in the correct channel.`**
 
@@ -48,7 +48,7 @@ This list includes a general outline of our rules. **Note that they are very ope
 
 **Rule 9: `Do not attempt to bypass punishments with an alt.`**
 
-*Unlike Hypixel, our small scale permits us to actually do something about ban evasion. If you bypass a temporary ban with an alt, you will be permanently banned.*
+*Unlike a certain large server, our small scale permits us to actually do something about ban evasion. If you bypass a temporary ban with an alt, you will be permanently banned.*
 
 **Rule 10: `Do not attempt to participate in or organize a "raid" on either server (Discord or Minecraft).`**
 
