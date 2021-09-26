@@ -98,6 +98,6 @@ You are not allowed to use mods that perform non-trivial actions: player movemen
 
 Glitches and exploits, as long as they are performed using the vanilla client under normal conditions (and subject to limitations as talked about under the "Cheating" section), are fully allowed. Leaderboard times may be freely set even if the run used glitches. *However*, after a glitch is patched by the development team, *all leaderboards that could have possibly been affected by the glitch will be reset*. 
 
-If at any point there is a glitch or exploit discovered which we *cannot* fix due to it being entirely out of our control, and the glitch itself is significantly game-breaking, exploitation of the glitch will be treated as cheating. If this occurs, a public announcement will be made beforehand.
+If at any point there is a glitch or exploit discovered which we *cannot* fix due to it being entirely out of our control, and the glitch itself is significantly game-breaking, exploitation of the glitch will be treated as cheating. If this occurs, a public announcement will be made beforehand. This situation is highly unlikely though, as there isn't much that is actually impossible for us to change.
 
 In the future, there may be substantial rewards given to players who report bugs which may be used to achieve faster times. Additionally, we may implement a run verification system where it will be necessary to submit full-run recordings (videos) from each player's perspective. 
