@@ -4,7 +4,7 @@ This page covers detailed information about our rules.
 
 This is the same document staff will use when determining when and what punishment(s) to give to rule-breakers.
 
-**If you believe you were punished unfairly, contact someone with @Mod or @Administrator via Discord, other than the person that banned you. Unlike a certain larger server, we will NOT copy-paste generic 'appeal denied' responses. Your issues will be thoroughly discussed. The staff team may also bring in third parties (typically players) to give neutral, unbiased review.**
+**If you believe you were punished unfairly, contact someone with @Mod or @Administrator via Discord. Unlike a certain larger server, we will NOT copy-paste generic 'appeal denied' responses. Your issues will be thoroughly discussed. The staff team may also bring in third parties (typically players) to give neutral, unbiased review.**
 
 **Once the review process has completed, the decision is final. No more appeals can be made for the same punishment. If you received multiple punishments, you may make ONE blanket appeal which states which punishments you wish to contest.**
 
