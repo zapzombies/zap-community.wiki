@@ -68,7 +68,7 @@ This list includes a general outline of our rules. **Note that they are very ope
 
 In general, you can only be muted for chat transgressions. Mutes apply both in-game and on Discord.
 
-Staff are encouraged to avoid using mutes for reasons other than repeated toxic behavior or harassment. 
+Staff are encouraged to avoid using mutes for reasons other than repeated toxic behavior or harassment. They are further encouraged to *warn* first before applying punishment.
 
 ## Banning
 
@@ -82,9 +82,9 @@ We have a near zero-tolerance policy for cheating of any kind. "Cheating" is, si
 
 Using autoclickers or other non-trivial kinds of macros is considered a relatively mild form of cheating, and is punished by a comparatively short ban of 30 days for the first offense, 90 for the second, a year-long ban for the third, and a permanent ban for the fourth. Using more "severe" cheats, such as many features provided by hacked clients (fly, noclip, etc) will result in a _permanent_ ban on the first incident.
 
-We do not ban for the usage of any "glitch" or exploit which may be performed using any unmodified vanilla client (see the "Glitches/Exploits) section for more"). An exception to this general statement is made for deliberately interrupting network connectivity to gain some kind of advantage, which would be considered a form of cheating; more specifically, deliberately inducing a state in which outgoing packets are blocked or hindered in any way. 
+We do not ban for the usage of any "glitch" or exploit which may be performed using any unmodified vanilla client (see the "Glitches/Exploits) section for more"). An exception to this general statement is made for deliberately interrupting network connectivity to gain some kind of advantage, which would be considered a form of cheating; more specifically, inducing a state in which outgoing or incoming packets are blocked or hindered in any way. 
 
-Unlike some other servers, we take a broad range of evidence into account when determining if cheating may have occurred. This includes, but is not limited to, verifiable evidence that earnest discussion of cheating occurred; and said discussion implied that the cheating had already happened. This "discussion" may be in the form of server chatlogs, a screenshare of a player's Discord DMs (including the full computer screen and Discord itself launching), or other difficult to fake evidence.
+Unlike some other servers, we take a broad range of evidence into account when determining if cheating may have occurred. This includes, but is not limited to, verifiable evidence that earnest discussion of cheating occurred. This "discussion" may be in the form of server chatlogs, a screenshare of a player's Discord DMs (including the full computer screen and Discord itself launching), or other difficult to fake evidence.
 
 In the future, players may receive significant rewards for finding sufficient evidence of and reporting cheaters. Currently, there are no such incentives. However, you may still report a rule-breaker by messaging anyone with the @Mod or @Administrator role on Discord. 
 
@@ -98,6 +98,6 @@ You are not allowed to use mods that perform non-trivial actions: player movemen
 
 Glitches and exploits, as long as they are performed using the vanilla client under normal conditions (and subject to limitations as talked about under the "Cheating" section), are fully allowed. Leaderboard times may be freely set even if the run used glitches. *However*, after a glitch is patched by the development team, *all leaderboards that could have possibly been affected by the glitch will be reset*. 
 
-If at any point there is a glitch or exploit discovered which we *cannot* fix due to it being entirely out of our control, and the glitch itself is significantly game-breaking, exploitation of the glitch will be treated as cheating.
+If at any point there is a glitch or exploit discovered which we *cannot* fix due to it being entirely out of our control, and the glitch itself is significantly game-breaking, exploitation of the glitch will be treated as cheating. If this occurs, a public announcement will be made beforehand.
 
 In the future, there may be substantial rewards given to players who report bugs which may be used to achieve faster times. Additionally, we may implement a run verification system where it will be necessary to submit full-run recordings (videos) from each player's perspective. 
