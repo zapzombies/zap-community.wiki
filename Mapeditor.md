@@ -38,7 +38,7 @@ To create "face bounds", and thus a window, run `/mapeditor window create` after
 
 If you did this successfully, the face bounds should all be outlined in blue particles.
 
-To create interior bounds, you will need to refer to windows by the numbers you assigned them earlier. To do this, select part of the interior, and run `/mapeditor window addbounds [window-index]`, where `[window-index]` is the number you marked. This command can be run multiple times for the same window; it will create multiple bounds. As in most cases, try to avoid creating too many interior bounds, as it may degrade performance. 
+To create interior bounds, you will need to refer to windows by the numbers you assigned them earlier. To do this, select part of the interior, and run `/mapeditor window addbounds [window-index]`, where `[window-index]` is the number you marked. This command can be run multiple times for the same window; it will create multiple bounds. As in most cases, try to avoid creating too many interior bounds, as it can degrade performance. Also, window interior bounds must *not* overlap the playable region! If they do, players may be teleported, seemingly at random, if they wander into the invisible bounds.
 
 ### Defining doors
 
