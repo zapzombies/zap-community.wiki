@@ -90,9 +90,9 @@ In the future, players may receive significant rewards for finding sufficient ev
 
 ## Trivial and non-trivial advantages
 
-Trivial advantages are "advantages" given by certain modifications to your client that are deemed to be acceptable for everyone to use. Aesthetic or performance modifications — shaders, Optifine, etc. are allowed. "Trivial automation" utilities, like chat macros, togglesprint, etc are also allowed. "Trivial knowledge" utilities include modifications which provide features like damage indicators and minimaps that do NOT visually display the location of entities. These are allowed.
+Trivial advantages are "advantages" given by certain modifications to your client that are deemed to be acceptable for everyone to use. Aesthetic or performance modifications — shaders, Optifine, etc. are allowed. "Trivial automation" utilities, like chat macros, togglesprint, etc are also allowed. "Trivial knowledge" utilities include modifications which provide features like minimaps that do NOT visually display the location of entities. These are allowed.
 
-You are not allowed to use mods that perform non-trivial actions: player movement, using items, switching what item you are holding, and attacking entities. You are not allowed to use mods that provide non-trivial knowledge (such as x-ray, tracers, entity-revealing minimaps, and freecam). 
+You are not allowed to use mods that perform non-trivial actions: player movement, using items, switching what item you are holding, and attacking entities. You are not allowed to use mods that provide non-trivial knowledge (such as x-ray, tracers, entity-revealing minimaps, damage indicators, and freecam). 
 
 ## Glitches/exploits
 
